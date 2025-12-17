@@ -1,0 +1,160 @@
+/* --------------------
+   GLOBAL STYLES
+-------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* --------------------
+   HEADER SECTION
+-------------------- */
+header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* --------------------
+   PROFILE SECTION (FLEXBOX)
+-------------------- */
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.profile img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.profile p {
+    max-width: 500px;
+    font-size: 1rem;
+    text-align: left;
+    display: block;
+}
+
+/* --------------------
+   SKILLS SECTION (GRID)
+-------------------- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.skill-card {
+    background-color: #e2e8f0;
+    padding: 25px;
+    text-align: center;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+/* --------------------
+   CONTACT SECTION
+-------------------- */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 1rem;
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* --------------------
+   FOOTER
+-------------------- */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+/* --------------------
+   RESPONSIVE DESIGN
+-------------------- */
+@media (max-width: 768px) {
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile p {
+        text-align: center;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
